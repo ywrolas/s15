@@ -1,33 +1,26 @@
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>StudySpot Finder｜專題成果</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StudySpot Finder｜讀書空間專題</title>
 <style>
-body{font-family:Arial,"Noto Sans TC",sans-serif;line-height:1.7;margin:0;background:#f5f6f8;color:#20242b}
-main{max-width:900px;margin:40px auto;padding:28px;background:white;border-radius:18px}
-h1{color:#294b65}a{color:#1769aa}.tag{display:inline-block;background:#e8f1f7;padding:4px 10px;border-radius:20px}
-section{margin:26px 0}li{margin:7px 0}
+*{box-sizing:border-box}body{margin:0;background:#faf8f2;color:#263a2d;font-family:system-ui,"Noto Sans TC",sans-serif;line-height:1.75}
+main{max-width:940px;margin:0 auto;padding:45px 24px}header{background:#eaf0e6;border-radius:24px;padding:40px}h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.1;margin:.4em 0}.button,a{color:#476341}.button{display:inline-block;color:#fff;background:#5a7652;border-radius:12px;padding:10px 18px;text-decoration:none}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}.box{background:#fff;border:1px solid #dce3d8;padding:20px;border-radius:16px}section{margin:32px 0}footer{color:#65746b}
 </style>
 </head>
-<body><main>
-<p class="tag">115-1 程式設計與統計軟體期末專題</p>
-<h1>StudySpot Finder</h1>
-<h2>依照預算與讀書氛圍，尋找適合自己的讀書地點</h2>
-<section><h3>專題摘要</h3>
-<p>本專題以需要尋找讀書空間的學生為使用者，探討如何依照預算、讀書氛圍與設備需求，提供個人化地點排序。系統先以條件篩選排除不符合需求的地點，再將安靜程度、採光、舒適程度及討論友善度轉換為偏好符合分數，並允許使用者調整各項權重。專題另以 R 進行描述統計、權重敏感度模擬及結果視覺化，並以 Python 實作互動推薦與功能測試。現階段示範資料為合成資料，正式成果將以查證後的公開資訊更新；推薦分數僅代表模型設定下的相對排序，不等於客觀品質。</p></section>
-<section><h3>作品展示</h3><p>互動程式部署完成後，請將連結放在這裡：<strong>（待補 Streamlit 網址）</strong></p></section>
-<section><h3>程式與資料</h3><ul>
-<li><a href="https://github.com/ywrolas/s15">GitHub 專案 Repository</a></li>
-<li><a href="README.md">README 與重現說明</a></li>
-<li><a href="data/study_spots.csv">示範資料</a></li>
-</ul></section>
-<section><h3>分析與驗證</h3><ul>
-<li>R 分析：analysis.R</li><li>Python 測試：test.py</li><li>AI 協作、技能與測試紀錄：docs/</li>
-</ul></section>
-<section><h3>報告與媒體</h3><p>報告、簡報、影片與字幕連結待完成後補上。</p></section>
-<section><h3>成員與分工</h3><p>請填入實際組員、負責工作與交叉審查人員；不可填寫未實際完成的分工。</p></section>
-<section><h3>資料與限制</h3><p>請在正式交件前補上每筆地點資料的來源、查詢日期、授權與評分依據。不得將合成示範資料當成實際調查結果。</p></section>
-<footer><small>最後更新：請填入實際日期。</small></footer>
+<body><main><header>
+<p>115-1 程式設計與統計軟體｜期末專題</p>
+<h1>今天，想在哪裡讀書？</h1>
+<h2>StudySpot Finder 台北讀書地圖</h2>
+<p>透過預算、氛圍及設備需求，找出適合自己的台北讀書空間。</p>
+<p>互動網站：待補正式 Streamlit 網址（將下方 STREAMLIT_URL 替換為實際網址再移除此行提醒）。</p>
+<!-- STREAMLIT_URL: 將以下 href="#" 改成正式 https://...streamlit.app 網址 -->
+<a class="button" href="#">前往互動推薦（待部署確認）</a>
+</header>
+<section class="grid"><div class="box"><h2>50 筆地點</h2><p>涵蓋臺北市12個行政區，30公共圖書館與20個商業閱讀空間。</p></div><div class="box"><h2>R × Python</h2><p>Python 篩選、排名與介面；R 描述統計、基準比較與模擬。</p></div><div class="box"><h2>透明資料</h2><p>逐筆來源、歷史價格、未知值與限制。</p></div></section>
+<section><h2>問題與方法</h2><p>固定預算與必要設備下，改變氛圍權重是否會改變推薦順序？以有來源支持的氛圍特徵加權，等權重作基準，並以1000組權重模擬檢視穩定程度。分數並非客觀品質或統計機率。</p></section>
+<section><h2>成果及程式</h2><ul><li><a href="https://github.com/ywrolas/s15">GitHub 程式與重現說明</a></li><li><a href="https://github.com/ywrolas/s15/blob/main/data/study_spots.csv">資料與逐筆來源</a></li><li>書面報告：待補</li><li>簡報：待補</li><li>影片與字幕：待補</li></ul></section>
+<section><h2>限制及 AI 揭露</h2><p>50筆為有目的的便利樣本，來源時點不同，沒有實地全面測量。價格、Wi-Fi、動物與規則可能改變，未知不代表沒有。AI協助整理、程式初版及測試，人工覆核及實際分析待組員完成與記錄。</p></section>
+<section><h2>成員分工</h2><p>待補實際成員與工作、交叉審查及授權確認。</p></section>
+<footer>資料查閱日 2026-12-20｜成果首頁草稿，正式交件前請補齊待補資訊。</footer>
 </main></body></html>
